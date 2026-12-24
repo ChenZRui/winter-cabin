@@ -1,0 +1,14 @@
+# Keep exported games and private drafts out of version control.
+*.html
+!/index.html
+*.htm
+*.zip
+*.bak
+*.log
+*.local
+.env*
+private/
+exports/
+node_modules/
+.DS_Store
+Thumbs.db
